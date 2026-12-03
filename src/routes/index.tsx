@@ -170,7 +170,7 @@ function BukitCumbriPage() {
       <section className="about-section" id="tentang" aria-labelledby="about-heading">
         <div className="page-shell about-layout">
           <div className="about-copy">
-            <p className="section-kicker">TENTANG BUKIT CUMBRI</p>
+            <p className="section-kicker"> </p>
             <h2 className="section-title" id="about-heading">Pesona Perbukitan Wonogiri</h2>
             <p>
               Bukit Cumbri terletak di perbatasan Kabupaten Wonogiri dan Kabupaten Purwantoro,
@@ -194,7 +194,7 @@ function BukitCumbriPage() {
         <img className="attractions-background" src={heroImage} alt="" aria-hidden="true" />
         <div className="page-shell attractions-content">
           <div className="attractions-heading">
-            <p className="section-kicker">DAYA TARIK</p>
+            <p className="section-kicker"> </p>
             <h2 id="attractions-heading">
               Jelajahi Keindahan
               <br />
@@ -259,15 +259,13 @@ function BukitCumbriPage() {
       <section className="visitor-info-section" id="lokasi" aria-labelledby="visitor-info-heading">
         <div className="page-shell visitor-info-shell">
           <div className="visitor-info-heading">
-            <p className="section-kicker">PANDUAN BERKUNJUNG</p>
+            <p className="section-kicker"> </p>
             <h2 id="visitor-info-heading">
               Informasi Penting
               <br />
               Sebelum Berkunjung
             </h2>
-            <span className="heading-mountain" aria-hidden="true">
-              <Mountain />
-            </span>
+           
           </div>
 
           <div className="visitor-info-grid">
@@ -332,7 +330,7 @@ function BukitCumbriPage() {
 
           <div className="location-layout">
             <div className="location-copy">
-              <p className="section-kicker">LOKASI</p>
+              <p className="section-kicker"> </p>
               <h3>
                 Temukan Jalan Menuju
                 <br />
@@ -411,7 +409,7 @@ function BukitCumbriPage() {
       <section className="end-gallery-section" id="galeri" aria-labelledby="end-gallery-heading">
         <div className="page-shell end-gallery-inner">
           <div className="end-gallery-heading">
-            <p className="section-kicker">GALERI</p>
+            <p className="section-kicker"> </p>
             <h2 className="section-title" id="end-gallery-heading">
               Momen Terbaik di Bukit Cumbri
             </h2>

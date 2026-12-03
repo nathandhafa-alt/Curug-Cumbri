@@ -2387,6 +2387,10 @@
     width: min(100% - 3.5rem, 64rem);
   }
 
+  .page-section {
+    padding-block: 4.25rem;
+  }
+
   .site-header {
     min-height: 3.5rem;
   }
@@ -2446,6 +2450,57 @@
 
   .hero-copy {
     padding-top: 3.8rem;
+  }
+
+  .about-layout {
+    gap: 2rem;
+  }
+
+  .attraction-grid,
+  .visitor-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visitor-info-card {
+    min-height: 6rem;
+  }
+
+  .visitor-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visitor-stats > div {
+    padding: 0.9rem 1rem;
+  }
+
+  .visitor-stats > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .visitor-stats > div:nth-child(n + 3) {
+    border-top: 1px solid color-mix(in oklab, var(--hero-foreground) 15%, transparent);
+  }
+
+  .location-layout {
+    grid-template-columns: minmax(14rem, 0.8fr) minmax(0, 1.2fr);
+    gap: 1.2rem;
+  }
+
+  .location-copy {
+    padding-left: 0;
+  }
+
+  .route-panel {
+    gap: 2rem;
+  }
+
+  .contact-inner {
+    gap: 1.5rem;
+  }
+
+  .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem 2rem;
   }
 }
 
@@ -2921,12 +2976,43 @@
     width: min(100% - 1.5rem, 40rem);
   }
 
+  .site-header {
+    padding-inline: 0.45rem 0.3rem;
+  }
+
+  .brand-logo {
+    width: 1.9rem;
+    height: 2.25rem;
+  }
+
+  .brand-copy span {
+    font-size: 0.55rem;
+  }
+
+  .brand-copy strong {
+    font-size: 1.1rem;
+  }
+
+  .hero-section {
+    min-height: 37rem;
+  }
+
   .hero-title-main {
-    font-size: 3.9rem;
+    font-size: clamp(3rem, 14vw, 3.9rem);
   }
 
   .hero-title-sub {
-    font-size: 2.3rem;
+    font-size: clamp(1.05rem, 5vw, 1.35rem);
+    line-height: 1.25;
+  }
+
+  .hero-region {
+    max-width: 31rem;
+    font-size: 0.82rem;
+  }
+
+  .mobile-nav {
+    width: min(18rem, calc(100vw - 1.5rem));
   }
 
   .hero-actions {
