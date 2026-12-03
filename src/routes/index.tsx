@@ -163,11 +163,7 @@ function BukitCumbriPage() {
               <MessageCircle aria-hidden="true" />
             </a>
           </aside>
-          <div className="hero-pagination" aria-hidden="true">
-            <span className="is-active" />
-            <span />
-            <span />
-          </div>
+          
         </div>
       </section>
 
@@ -521,15 +517,7 @@ function BukitCumbriPage() {
             <h3>Informasi</h3>
             <a href="#lokasi">Lokasi &amp; Rute</a>
             <a href="#galeri">Galeri</a>
-            <a href="#rute">Daya Tarik</a>
           </nav>
-          <div className="footer-column footer-contact">
-            <h3>Kontak</h3>
-            <p>Perbatasan Wonogiri &amp; Ponorogo</p>
-            <a href="https://wa.me/6281215834888" target="_blank" rel="noreferrer">
-              WhatsApp: 0812-1583-4888
-            </a>
-          </div>
           <div className="footer-bottom">
             <span>© 2026 Bukit Cumbri</span>
             <div className="footer-socials" aria-label="Media sosial Bukit Cumbri">
