@@ -1,0 +1,4 @@
+- [ ] Build Bukit Cumbri home page with the supplied visual reference and mobile-first design.
+- [ ] Add route comparison, parking guidance, nearby attractions, trail sequence, visiting-hours chart, safety checklist, and highlights.
+- [ ] Avoid unsupported duration, temperature, camping-permission, and parking-fee claims; direct visitors to confirm locally.
+- [ ] Verify desktop/mobile rendering, interactions, and route metadata.
