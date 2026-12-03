@@ -133,7 +133,7 @@ function BukitCumbriPage() {
                 <a href="#rute">Jelajahi Bukit Cumbri <ArrowRight aria-hidden="true" /></a>
               </Button>
               <Button asChild className="hero-outline-button" size="lg" variant="outline">
-                <a href="#lokasi">Tentang Bukit Cumbri <ArrowDown aria-hidden="true" /></a>
+                <a href="#tentang">Tentang Bukit Cumbri <ArrowDown aria-hidden="true" /></a>
               </Button>
             </div>
           </div>
