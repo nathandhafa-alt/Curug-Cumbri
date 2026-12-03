@@ -538,9 +538,7 @@ function BukitCumbriPage() {
                 <AtSign aria-hidden="true" />
               </a>
             </div>
-            <a href="#top" className="back-to-top">
-              Kembali ke atas <ArrowDown aria-hidden="true" />
-            </a>
+           
           </div>
         </div>
       </footer>
