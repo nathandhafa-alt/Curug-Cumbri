@@ -170,8 +170,8 @@
 .hero-section {
   position: relative;
   display: flex;
-  min-height: min(36rem, 62svh);
-  height: min(48rem, 62svh);
+  min-height: min(40rem, 78svh);
+  height: min(48rem, 78svh);
   overflow: hidden;
   isolation: isolate;
   color: var(--forest-deep);
@@ -189,7 +189,7 @@
 .hero-image {
   z-index: -2;
   object-fit: cover;
-  object-position: center 54%;
+  object-position: center 58%;
 }
 
 .hero-overlay {
@@ -211,10 +211,21 @@
 .site-header {
   position: relative;
   display: flex;
-  min-height: 3.1rem;
+  min-height: 3.35rem;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+  margin-top: 0.35rem;
+  border: 1px solid color-mix(in oklab, var(--hero-foreground) 18%, transparent);
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, color-mix(in oklab, var(--forest-deep) 38%, transparent), color-mix(in oklab, var(--forest) 14%, transparent)),
+    color-mix(in oklab, var(--forest-deep) 18%, transparent);
+  box-shadow:
+    0 10px 28px -18px color-mix(in oklab, var(--forest-deep) 88%, transparent),
+    inset 0 1px 0 color-mix(in oklab, var(--hero-foreground) 16%, transparent);
+  padding-inline: 0.65rem 0.5rem;
+  backdrop-filter: blur(10px);
   z-index: 2;
 }
 
@@ -224,6 +235,14 @@
   align-items: center;
   gap: 0.65rem;
   color: var(--hero-foreground);
+}
+
+.brand-mark::after {
+  content: "";
+  width: 1px;
+  height: 1.65rem;
+  margin-left: 0.15rem;
+  background: color-mix(in oklab, var(--hero-foreground) 18%, transparent);
 }
 
 .brand-logo {
@@ -256,18 +275,46 @@
   display: flex;
   align-items: center;
   gap: clamp(0.55rem, 1vw, 0.95rem);
-  color: color-mix(in oklab, var(--forest-deep) 88%, transparent);
-  font-size: 0.62rem;
-  font-weight: 500;
+  color: color-mix(in oklab, var(--hero-foreground) 94%, transparent);
+  font-size: 0.64rem;
+  font-weight: 600;
+  text-shadow: 0 1px 8px color-mix(in oklab, var(--forest-deep) 35%, transparent);
+}
+
+.desktop-nav a {
+  position: relative;
+  padding-block: 0.55rem;
+}
+
+.desktop-nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0.22rem;
+  left: 0;
+  height: 1.5px;
+  border-radius: 999px;
+  background: var(--sunrise);
+  opacity: 0;
+  transform: scaleX(0.35);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.desktop-nav a:first-child::after,
+.desktop-nav a:hover::after,
+.desktop-nav a:focus-visible::after {
+  opacity: 1;
+  transform: scaleX(1);
 }
 
 .header-cta {
   min-height: 2rem;
-  border: 1px solid color-mix(in oklab, var(--hero-foreground) 20%, var(--forest-deep));
+  border: 1px solid color-mix(in oklab, var(--sunrise) 65%, var(--hero-foreground));
   border-radius: 999px;
-  background: var(--forest-deep);
+  background: linear-gradient(135deg, var(--forest), var(--forest-deep));
   padding-inline: 0.9rem;
   color: var(--hero-foreground);
+  box-shadow: 0 7px 18px -10px var(--sunrise);
   font-size: 0.62rem;
   font-weight: 700;
   white-space: nowrap;
@@ -297,6 +344,7 @@
   width: min(100%, 38rem);
   margin-top: auto;
   margin-bottom: auto;
+  padding-left: 2.25rem;
   padding-top: 1.9rem;
   padding-bottom: 1.7rem;
 }
@@ -329,7 +377,7 @@
 .hero-title-main {
   color: var(--forest-deep);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(4rem, 7.4vw, 6.6rem);
+  font-size: clamp(3.7rem, 7vw, 6.6rem);
   font-weight: 400;
   letter-spacing: -0.045em;
 }
@@ -2337,6 +2385,17 @@
 @media (max-width: 760px) {
   .page-shell {
     width: min(100% - 2rem, 40rem);
+  }
+
+  .site-header {
+    min-height: 3.25rem;
+    margin-top: 0.15rem;
+    border-radius: 0.8rem;
+    padding-inline: 0.55rem 0.35rem;
+  }
+
+  .brand-mark::after {
+    display: none;
   }
 
   .header-cta {

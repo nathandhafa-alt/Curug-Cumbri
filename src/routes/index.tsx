@@ -84,8 +84,8 @@ function BukitCumbriPage() {
             <a className="brand-mark" href="#top" aria-label="Bukit Cumbri, kembali ke atas">
               <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
               <span className="brand-copy">
-                <span>CUMBRI</span>
-                <strong>The Golden Sunrise of Central & East Java</strong>
+                <strong>CUMBRI</strong>
+                <span>The Golden Sunrise of Central & East Java</span>
               </span>
             </a>
 
@@ -97,9 +97,7 @@ function BukitCumbriPage() {
               <a href="#lokasi">Lokasi</a>
               <a href="#kontak">Kontak</a>
             </nav>
-            <Button asChild className="header-cta">
-              <a href="#lokasi">Rencanakan Perjalanan <ArrowRight aria-hidden="true" /></a>
-            </Button>
+           
 
             <Button
               className="mobile-menu-toggle"
@@ -125,7 +123,6 @@ function BukitCumbriPage() {
           </header>
 
           <div className="hero-copy">
-            <p className="hero-kicker"><span /> HIDDEN GEM WONOGIRI</p>
             <h1 className="hero-title" id="hero-title">
               <span className="hero-title-main">BUKIT<br />CUMBRI</span>
               <span className="hero-title-sub">Keindahan Alam, Ketenangan Jiwa</span>
@@ -506,8 +503,8 @@ function BukitCumbriPage() {
             <a className="brand-mark footer-brand" href="#top">
               <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
               <span className="brand-copy">
-                <span>CUMBRI</span>
-                <strong>The Golden Sunrise of Central & East Java</strong>
+                <strong>CUMBRI</strong>
+                <span>The Golden Sunrise of Central & East Java</span>
               </span>
             </a>
             <p>
