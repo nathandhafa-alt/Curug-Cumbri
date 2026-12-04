@@ -127,7 +127,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 1.25rem;
+    scroll-padding-top: 5rem;
   }
 
   body {
@@ -208,16 +208,22 @@
   padding-bottom: 1.1rem;
 }
 
+.hero-content::before {
+  content: "";
+  min-height: 3.7rem;
+}
+
 .site-header {
-  position: relative;
+  position: fixed;
+  top: 1rem;
+  left: 50%;
   display: flex;
-  width: calc(100% - 2rem);
+  width: min(calc(100% - 4.5rem), 72rem);
   min-height: 3.35rem;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-top: 0.35rem;
-  margin-inline: auto;
+  margin: 0;
   border: 1px solid color-mix(in oklab, var(--hero-foreground) 18%, transparent);
   border-radius: 999px;
   background:
@@ -228,7 +234,8 @@
     inset 0 1px 0 color-mix(in oklab, var(--hero-foreground) 16%, transparent);
   padding-inline: 0.65rem 0.5rem;
   backdrop-filter: blur(10px);
-  z-index: 2;
+  transform: translateX(-50%);
+  z-index: 20;
 }
 
 .brand-mark {
@@ -844,6 +851,11 @@
   padding: 1.05rem 1rem;
 }
 
+.visitor-info-card:hover {
+  border-color: var(--forest);
+  background-color: color-mix(in oklab, var(--forest-soft) 12%, transparent);
+}
+
 .visitor-info-card > svg {
   width: 1.4rem;
   height: 1.4rem;
@@ -986,6 +998,7 @@
   border-radius: 0.75rem;
   background-color: color-mix(in oklab, var(--card) 64%, transparent);
   padding: 1rem 1.2rem;
+  box-shadow: 0 10px 28px -20px var(--forest-deep);
 }
 
 .route-steps-title {
@@ -2394,7 +2407,12 @@
   }
 
   .site-header {
+    width: min(calc(100% - 5.5rem), 62rem);
     min-height: 3.5rem;
+  }
+
+  .hero-content::before {
+    min-height: 3.85rem;
   }
 
   .desktop-nav,
@@ -2517,12 +2535,18 @@
   }
 
   .site-header {
-    width: calc(100% - 1rem);
+    width: min(calc(100% - 3rem), 39rem);
     min-height: 3.25rem;
-    margin-top: 0.15rem;
-    margin-inline: auto;
     border-radius: 0.8rem;
     padding-inline: 0.55rem 0.35rem;
+  }
+
+  .hero-content::before {
+    min-height: 3.4rem;
+  }
+
+  html {
+    scroll-padding-top: 4.5rem;
   }
 
   .brand-mark::after {
@@ -3007,6 +3031,7 @@
   }
 
   .site-header {
+    width: calc(100% - 2.5rem);
     padding-inline: 0.45rem 0.3rem;
   }
 

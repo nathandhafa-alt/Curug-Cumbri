@@ -76,52 +76,51 @@ function BukitCumbriPage() {
 
   return (
     <main>
+      <header className="site-header">
+        <a className="brand-mark" href="#top" aria-label="Bukit Cumbri, kembali ke atas">
+          <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
+          <span className="brand-copy">
+            <strong>CUMBRI</strong>
+            <span>The Golden Sunrise of Central & East Java</span>
+          </span>
+        </a>
+
+        <nav className="desktop-nav" aria-label="Navigasi utama">
+          <a href="#top">Beranda</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#rute">Daya Tarik</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <Button
+          className="mobile-menu-toggle"
+          variant="ghost"
+          size="icon"
+          aria-label={menuOpen ? "Tutup menu" : "Buka menu"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+        </Button>
+
+        {menuOpen && (
+          <nav className="mobile-nav" aria-label="Navigasi utama">
+            <a href="#top" onClick={closeMenu}>Beranda</a>
+            <a href="#tentang" onClick={closeMenu}>Tentang</a>
+            <a href="#rute" onClick={closeMenu}>Daya Tarik</a>
+            <a href="#galeri" onClick={closeMenu}>Galeri</a>
+            <a href="#lokasi" onClick={closeMenu}>Lokasi</a>
+            <a href="#kontak" onClick={closeMenu}>Kontak</a>
+          </nav>
+        )}
+      </header>
+
       <section className="hero-section" id="top" aria-labelledby="hero-title">
         <img className="hero-image" src={heroImage} alt="" aria-hidden="true" />
         <div className="hero-overlay" aria-hidden="true" />
         <div className="hero-content page-shell">
-          <header className="site-header">
-            <a className="brand-mark" href="#top" aria-label="Bukit Cumbri, kembali ke atas">
-              <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
-              <span className="brand-copy">
-                <strong>CUMBRI</strong>
-                <span>The Golden Sunrise of Central & East Java</span>
-              </span>
-            </a>
-
-            <nav className="desktop-nav" aria-label="Navigasi utama">
-              <a href="#top">Beranda</a>
-              <a href="#tentang">Tentang</a>
-              <a href="#rute">Daya Tarik</a>
-              <a href="#galeri">Galeri</a>
-              <a href="#lokasi">Lokasi</a>
-              <a href="#kontak">Kontak</a>
-            </nav>
-           
-
-            <Button
-              className="mobile-menu-toggle"
-              variant="ghost"
-              size="icon"
-              aria-label={menuOpen ? "Tutup menu" : "Buka menu"}
-              aria-expanded={menuOpen}
-              onClick={() => setMenuOpen((open) => !open)}
-            >
-              {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-            </Button>
-
-            {menuOpen && (
-              <nav className="mobile-nav" aria-label="Navigasi utama">
-                <a href="#top" onClick={closeMenu}>Beranda</a>
-                <a href="#tentang" onClick={closeMenu}>Tentang</a>
-                <a href="#rute" onClick={closeMenu}>Daya Tarik</a>
-                <a href="#galeri" onClick={closeMenu}>Galeri</a>
-                <a href="#lokasi" onClick={closeMenu}>Lokasi</a>
-                <a href="#kontak" onClick={closeMenu}>Kontak</a>
-              </nav>
-            )}
-          </header>
-
           <div className="hero-copy">
             <h1 className="hero-title" id="hero-title">
               <span className="hero-title-main">BUKIT<br />CUMBRI</span>
