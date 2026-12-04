@@ -84,7 +84,7 @@ function BukitCumbriPage() {
             <a className="brand-mark" href="#top" aria-label="Bukit Cumbri, kembali ke atas">
               <img className="brand-logo" src="/logo.png" alt="" aria-hidden="true" />
               <span className="brand-copy">
-                <strong>CUMBRI</strong>
+                <strong>COMBRO</strong>
                 <span>The Golden Sunrise of Central & East Java</span>
               </span>
             </a>
